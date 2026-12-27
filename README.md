@@ -1,34 +1,50 @@
 # 🎓 Professional Certifications
 
-Welcome to my professional certification portfolio.
+A collection of my professional certifications, specialized
+learning programs, and technical skills developed through
+recognized educational platforms.
 
-I am a Computer Science student passionate about
-Artificial Intelligence, emerging technologies,
-and continuous skill development.
+**Learner:** Muhammad Iqram
 
-## 📚 Certification Portfolio
+---
 
-| Specialization | Issuer | Courses | Status |
-|---|---|---|---|
-| [Google Prompting Essentials](./Google-Prompting-Essentials/) | Google | 3 | In Progress |
+## 🏆 Completed Specializations
 
-## 🤖 Google Prompting Essentials
+### 🤖 Google Prompting Essentials
 
-**Authorized by:** Google  
+**Provider:** Google  
 **Platform:** Coursera  
-**Completed Courses:** 3
+**Status:** Completed  
+**Courses Completed:** 4/4
 
-### 📜 Verified Certificates
+<p align="center">
+  <img src="Google-Prompting-Essentials/Google%20Prompting%20Essentials%20Specialization.png" width="550" alt="Google Prompting Essentials Specialization Certificate">
+</p>
 
-- [Start Writing Prompts like a Pro](https://coursera.org/verify/NBSJXB0V73ZE)
-- [Design Prompts for Everyday Work Tasks](https://coursera.org/verify/F3BWGSFTA1UO)
-- [Use AI as a Creative or Expert Partner](https://coursera.org/verify/JOUTJI1IWILU)
+<p align="center">
+  <a href="https://coursera.org/verify/specialization/DHH5CVY0MK15">🔗 Verify Specialization</a> |
+  <a href="Google-Prompting-Essentials/">📂 Explore All 4 Courses</a>
+</p>
 
-[📂 Explore All AI Certificates](./Google-Prompting-Essentials/)
+---
 
-## 🌱 Continuous Learning
+## 🛠️ Skills Developed
 
-This repository documents my ongoing professional
-development and commitment to lifelong learning.
+- Prompt Engineering
+- Generative AI
+- AI-Assisted Productivity
+- AI-Assisted Data Analysis
+- Creative Problem Solving
+- Presentation Building
 
-More certifications will be added as I progress.
+---
+
+## 📊 Certification Progress
+
+| Specialization | Provider | Progress |
+|---|---|---|
+| [Google Prompting Essentials](Google-Prompting-Essentials/) | Google | 4/4 Completed |
+
+---
+
+*Continuously learning and building skills for the future.*
