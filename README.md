@@ -18,7 +18,9 @@ recognized educational platforms.
 **Courses Completed:** 4/4
 
 <p align="center">
-  <img src="Google-Prompting-Essentials/Google%20Prompting%20Essentials%20Specialization.png" width="550" alt="Google Prompting Essentials Specialization Certificate">
+  <a href="https://coursera.org/verify/specialization/DHH5CVY0MK15">
+    <img src="Google-Prompting-Essentials/Google%20Prompting%20Essentials%20Specialization.png" width="550" alt="Google Prompting Essentials Specialization Certificate">
+  </a>
 </p>
 
 <p align="center">
